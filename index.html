@@ -1,0 +1,301 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Emillyn Amorim · Links</title>
+<meta name="description" content="Comunidade, templates, consultoria, mentoria e parcerias com a Emillyn Amorim (@emillyn.amorim).">
+<meta property="og:title" content="Emillyn Amorim">
+<meta property="og:description" content="Instagram que cresce e que vende. Escolhe por onde começar.">
+<meta property="og:image" content="foto.jpg">
+<meta name="theme-color" content="#F3EEE6">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --creme:#F3EEE6; --papel:#FBF8F3; --areia:#EFE8DE; --linha:#E4DBCF;
+    --cafe:#231A17; --espresso:#2B1F1C; --taupe:#857770;
+    --rose:#B4566A; --rose-esc:#8F3F52; --rose-suave:#F1E0E0; --rose-claro:#D98A98;
+    --verde:#4A7A58; --verde-s:#E1EBDF; --azul:#3D5D8D; --azul-s:#DFE6F0;
+    --roxo:#6B5591; --roxo-s:#E8E2EF; --must:#946F1D; --must-s:#F3E9CF;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+  body{background:var(--creme);color:var(--cafe);font-family:'Manrope',system-ui,sans-serif;font-size:15px;line-height:1.5;
+       padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom)}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:520px;margin:0 auto;padding:0 18px}
+  .serif{font-family:'Instrument Serif',Georgia,serif;font-weight:400}
+  em{font-style:italic;color:var(--rose)}
+
+  /* TOPO */
+  header{text-align:center;padding:40px 0 8px}
+  header{padding-top:22px}
+  .hero-foto{position:relative;margin:0 0 34px}
+  .hero-foto img{display:block;width:100%;height:auto;border-radius:28px;background:var(--areia)}
+  .selo{position:absolute;left:14px;bottom:-18px;display:flex;align-items:center;gap:10px;background:var(--papel);border:1px solid var(--linha);
+        border-radius:16px;padding:10px 16px;box-shadow:0 8px 28px rgba(43,31,28,.12);text-align:left}
+  .selo b{font-family:'Instrument Serif',Georgia,serif;font-weight:400;font-size:28px;line-height:1;color:var(--rose)}
+  .selo span{font-size:11.5px;line-height:1.3;color:var(--taupe);font-weight:500}
+  .arroba{display:inline-block;font-size:12px;font-weight:600;color:var(--rose-esc);background:var(--rose-suave);border-radius:99px;padding:5px 14px;margin-bottom:10px}
+  .nome{font-size:36px;line-height:1}
+  .frase{font-size:28px;line-height:1.1;margin:22px auto 10px;max-width:400px}
+  .sub{color:var(--taupe);font-size:14px;max-width:390px;margin:0 auto}
+  .provas{display:flex;justify-content:center;gap:8px;flex-wrap:wrap;margin-top:18px}
+  .pill{font-size:12px;font-weight:600;padding:6px 12px;border-radius:99px;background:var(--papel);border:1px solid var(--linha);color:var(--cafe)}
+
+  /* POR ONDE COMEÇAR */
+  .guia{margin:30px 0 8px;background:var(--papel);border:1px solid var(--linha);border-radius:22px;padding:20px 18px}
+  .rotulo{font-size:10.5px;font-weight:700;letter-spacing:1.4px;text-transform:uppercase;color:var(--taupe)}
+  .guia h2{font-size:26px;line-height:1.1;margin:6px 0 14px}
+  .opcoes{display:grid;gap:8px}
+  .opcao{display:flex;align-items:center;justify-content:space-between;gap:10px;width:100%;text-align:left;font:inherit;font-weight:600;font-size:14px;
+         color:var(--cafe);background:var(--creme);border:1px solid var(--linha);border-radius:12px;padding:13px 14px;cursor:pointer;transition:background .2s,border-color .2s}
+  .opcao:hover,.opcao:focus-visible{background:var(--rose-suave);border-color:var(--rose-claro);outline:none}
+  .opcao span{font-weight:500;font-size:12px;color:var(--taupe);white-space:nowrap}
+  .opcao svg{flex:none;color:var(--rose)}
+
+  /* SEÇÕES */
+  section{padding:30px 0 4px}
+  .sec-topo{margin-bottom:14px}
+  .sec-topo h2{font-size:30px;line-height:1.05;margin-top:4px}
+  .sec-topo p{color:var(--taupe);font-size:13.5px;margin-top:6px}
+
+  .card{position:relative;background:var(--papel);border:1px solid var(--linha);border-radius:16px;padding:18px 18px 16px 20px;margin-bottom:12px;overflow:hidden;
+        transition:box-shadow .3s,border-color .3s}
+  .card::before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:var(--faixa,var(--rose))}
+  .card.realce{border-color:var(--rose);box-shadow:0 0 0 3px var(--rose-suave)}
+  .etq{display:inline-block;font-size:10.5px;font-weight:700;letter-spacing:.8px;text-transform:uppercase;padding:4px 10px;border-radius:99px;
+       background:var(--etq-bg,var(--rose-suave));color:var(--etq-cor,var(--rose-esc))}
+  .card h3{font-size:25px;line-height:1.05;margin:10px 0 6px}
+  .card p{font-size:14px;color:#4d413c}
+  .lista{list-style:none;margin:10px 0 0;display:grid;gap:5px}
+  .lista li{font-size:13.5px;color:#4d413c;padding-left:20px;position:relative}
+  .lista li::before{content:"";position:absolute;left:2px;top:7px;width:9px;height:5px;border-left:1.6px solid var(--verde);border-bottom:1.6px solid var(--verde);transform:rotate(-45deg)}
+  .rodape-card{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:14px;flex-wrap:wrap}
+  .preco{font-weight:600;font-size:20px;font-variant-numeric:tabular-nums;color:var(--cafe)}
+  .preco small{font-size:12px;font-weight:500;color:var(--taupe)}
+  .info{font-size:12.5px;font-weight:600;color:var(--taupe)}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font-weight:600;font-size:14px;border-radius:10px;padding:12px 18px;
+       background:var(--rose);color:#fff;transition:background .2s,transform .2s;min-height:46px}
+  .btn:hover{background:var(--rose-esc)}
+  .btn:active{transform:scale(.98)}
+  .btn.cheio{width:100%;margin-top:14px}
+  .btn.sec{background:transparent;color:var(--cafe);border:1px solid var(--linha)}
+  .btn.sec:hover{background:var(--areia)}
+
+  .mini{display:flex;align-items:center;gap:12px;background:transparent;border:1px dashed var(--linha);border-radius:14px;padding:13px 15px;font-size:13.5px}
+  .mini b{display:block;font-size:14px}
+  .mini span{color:var(--taupe);font-size:12.5px}
+  .mini svg{flex:none;margin-left:auto;color:var(--rose)}
+  .mini:hover{background:var(--papel)}
+
+  /* DEPOIMENTOS */
+  .depos{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px;margin:0 -18px;padding-left:18px;padding-right:18px;scrollbar-width:none}
+  .depos::-webkit-scrollbar{display:none}
+  .depo{flex:0 0 82%;scroll-snap-align:start;background:var(--papel);border:1px solid var(--linha);border-radius:16px;padding:18px}
+  .depo q{display:block;font-family:'Instrument Serif',Georgia,serif;font-size:21px;line-height:1.2;quotes:"\201C" "\201D"}
+  .depo small{display:block;margin-top:10px;font-size:12px;color:var(--taupe);font-weight:600}
+
+  /* MARCAS */
+  .marcas{background:var(--espresso);color:#F3ECE4;border-radius:22px;padding:26px 20px;margin-top:6px}
+  .marcas .rotulo{color:#bba99f}
+  .marcas h2{font-size:32px;line-height:1.05;margin:6px 0 8px}
+  .marcas em{color:var(--rose-claro)}
+  .marcas p{color:#d8cbc2;font-size:14px}
+  .numeros{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:18px 0}
+  .num{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);border-radius:14px;padding:12px 14px}
+  .num b{display:block;font-family:'Instrument Serif',Georgia,serif;font-weight:400;font-size:30px;line-height:1}
+  .num span{font-size:12px;color:#bba99f}
+  .formatos{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:6px}
+  .formatos span{font-size:12px;font-weight:600;padding:6px 11px;border-radius:99px;border:1px solid rgba(255,255,255,.18);color:#efe4dc}
+  .marcas .btn{background:var(--rose)}
+  .marcas .btn:hover{background:#c9677b}
+
+  footer{text-align:center;padding:34px 0 40px}
+  .redes{display:flex;justify-content:center;gap:10px;margin-bottom:18px}
+  .redes a{width:44px;height:44px;border-radius:50%;border:1px solid var(--linha);background:var(--papel);display:grid;place-items:center;color:var(--cafe)}
+  .redes a:hover{background:var(--areia)}
+  .lema{font-size:22px}
+  footer small{display:block;margin-top:8px;color:var(--taupe);font-size:11.5px}
+
+  @media (min-width:700px){
+    header{padding-top:56px}
+    .frase{font-size:32px}
+  }
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <div class="hero-foto">
+      <img src="foto.jpg" alt="Emillyn Amorim" width="900" height="748">
+      <div class="selo"><b>25 mil</b><span>seguidoras<br>no Instagram</span></div>
+    </div>
+    <div class="arroba">@emillyn.amorim</div>
+    <h1 class="nome serif">Emillyn Amorim</h1>
+    <p class="frase serif">Instagram que cresce e que <em>vende</em>, de verdade.</p>
+    <p class="sub">Mãe de dois e criadora de conteúdo. Ensino mulheres com rotina corrida a transformar o perfil em negócio, sem fingir uma vida que não é a delas.</p>
+    <div class="provas">
+      <span class="pill">+200 marcas</span>
+      <span class="pill">+150 alunas e trabalhos</span>
+    </div>
+  </header>
+
+  <!-- POR ONDE COMEÇAR -->
+  <div class="guia" id="comecar">
+    <div class="rotulo">Por onde começar</div>
+    <h2 class="serif">O que tu precisa <em>agora?</em></h2>
+    <div class="opcoes">
+      <button class="opcao" data-alvo="best">Quero postar com constância e saber o que gravar <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M9 6l6 6-6 6"/></svg></button>
+      <button class="opcao" data-alvo="negocio">Quero organizar o meu negócio <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M9 6l6 6-6 6"/></svg></button>
+      <button class="opcao" data-alvo="renda">Quero começar a ganhar com o meu perfil <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M9 6l6 6-6 6"/></svg></button>
+      <button class="opcao" data-alvo="gps">Quero alguém olhando o meu perfil comigo <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M9 6l6 6-6 6"/></svg></button>
+      <button class="opcao" data-alvo="marcas">Sou uma marca e quero uma parceria <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M9 6l6 6-6 6"/></svg></button>
+    </div>
+  </div>
+
+  <!-- COMUNIDADE -->
+  <section id="sec-comunidade">
+    <div class="sec-topo">
+      <div class="rotulo">Comunidade</div>
+      <h2 class="serif">Criar junto é mais <em>leve</em></h2>
+    </div>
+
+    <article class="card" id="best">
+      <span class="etq">Assinatura mensal</span>
+      <h3 class="serif">Comunidade Best Criadora</h3>
+      <p>Pra quem trava na hora de postar e quer constância sem criar tudo do zero.</p>
+      <ul class="lista">
+        <li>Aula ao vivo toda semana, com correção dos teus conteúdos</li>
+        <li>Ideias prontas pra todos os dias do mês, por nicho</li>
+        <li>Banco de ganchos e grupo de suporte</li>
+      </ul>
+      <div class="rodape-card">
+        <div class="preco">R$87,90 <small>/mês · sem fidelidade</small></div>
+      </div>
+      <a class="btn cheio" href="https://emillynamorim.github.io/comunidadebestcriadora/">Conhecer a comunidade</a>
+    </article>
+
+    <a class="mini" href="https://chat.whatsapp.com/DzEwoX6D68EHGJfxI72H63" target="_blank" rel="noopener">
+      <div><b>Ainda não é a hora?</b><span>Entra no grupo gratuito do WhatsApp</span></div>
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M9 6l6 6-6 6"/></svg>
+    </a>
+  </section>
+
+  <!-- PRODUTOS -->
+  <section id="sec-produtos">
+    <div class="sec-topo">
+      <div class="rotulo">Acesso na hora</div>
+      <h2 class="serif">Pra começar <em>hoje</em></h2>
+      <p>Pagamento único. Chega no teu e-mail logo depois da compra.</p>
+    </div>
+
+    <article class="card" id="negocio" style="--faixa:var(--azul);--etq-bg:var(--azul-s);--etq-cor:var(--azul)">
+      <span class="etq">Template no Notion</span>
+      <h3 class="serif">Meu Negócio em Um Lugar</h3>
+      <p>Tu abre uma página e já sabe o que fazer hoje: conteúdo, clientes, dinheiro e metas juntos, com passo a passo pra configurar.</p>
+      <div class="rodape-card">
+        <div class="preco">R$67</div>
+        <a class="btn" href="https://emillynamorim-ass.github.io/meu-negocio/">Ver como funciona</a>
+      </div>
+    </article>
+
+    <article class="card" id="renda" style="--faixa:var(--verde);--etq-bg:var(--verde-s);--etq-cor:var(--verde)">
+      <span class="etq">Cartilha · plano de 7 dias</span>
+      <h3 class="serif">Renda Extra Sem Criar Nada Novo</h3>
+      <p>Tu já indica coisas todo dia. A cartilha mostra como começar com afiliação, publi e permuta, com os seguidores que tu tem hoje.</p>
+      <div class="rodape-card">
+        <div class="preco">R$57</div>
+        <a class="btn" href="https://emillynamorim-ass.github.io/renda-extra/">Ver a cartilha</a>
+      </div>
+    </article>
+  </section>
+
+  <!-- COMIGO -->
+  <section id="sec-comigo">
+    <div class="sec-topo">
+      <div class="rotulo">Trabalhe comigo · vagas limitadas</div>
+      <h2 class="serif">Acompanhamento <em>individual</em></h2>
+      <p>Tu me chama no WhatsApp, eu te explico como funciona e vejo se tenho data pra ti.</p>
+    </div>
+
+    <article class="card" id="gps" style="--faixa:var(--rose)">
+      <span class="etq">Análise de perfil</span>
+      <h3 class="serif">GPS do Perfil</h3>
+      <p>Analiso o teu Instagram inteiro: bio, destaques, feed, reels, stories e legendas. Tu sai da reunião com plano de ação, calendário de conteúdo e meu suporte por 30 dias.</p>
+      <a class="btn cheio" href="https://wa.me/5547999323070?text=Oi%20Emillyn!%20Vim%20pelo%20link%20da%20bio%20e%20quero%20saber%20do%20GPS%20do%20Perfil" target="_blank" rel="noopener">Quero meu GPS</a>
+    </article>
+
+    <article class="card" id="consultoria" style="--faixa:var(--must);--etq-bg:var(--must-s);--etq-cor:var(--must)">
+      <span class="etq">Pra quem já tem audiência</span>
+      <h3 class="serif">Consultoria de Monetização</h3>
+      <p>Pra começar a ser paga pelas marcas com estratégia: permuta, publi, afiliação, mídia kit e negociação, num plano feito pro teu perfil.</p>
+      <a class="btn cheio" href="https://wa.me/5547999323070?text=Oi%20Emillyn!%20Vim%20pelo%20link%20da%20bio%20e%20quero%20saber%20da%20Consultoria%20de%20Monetiza%C3%A7%C3%A3o" target="_blank" rel="noopener">Quero saber como funciona</a>
+    </article>
+
+    <article class="card" id="estrutura" style="--faixa:var(--espresso);--etq-bg:var(--areia);--etq-cor:var(--cafe)">
+      <span class="etq">12 meses · entrada por entrevista</span>
+      <h3 class="serif">Mentoria Estrutura</h3>
+      <p>Pra quem já tem clientes e renda, mas vive no improviso. Um ano comigo organizando conteúdo, financeiro, imagem e parcerias. O simples bem feito dá certo.</p>
+      <a class="btn cheio" href="https://wa.me/5547999323070?text=Oi%20Emillyn!%20Vim%20pelo%20link%20da%20bio%20e%20quero%20saber%20da%20Mentoria%20Estrutura" target="_blank" rel="noopener">Quero fazer a entrevista</a>
+    </article>
+  </section>
+
+  <!-- DEPOIMENTOS -->
+  <section id="sec-depos">
+    <div class="sec-topo">
+      <div class="rotulo">Quem já passou por aqui</div>
+    </div>
+    <div class="depos">
+      <div class="depo"><q>Eu fechei 2 parcerias sozinha graças a você. A confiança que me passou…</q><small>Aluna</small></div>
+      <div class="depo"><q>Você literalmente mudou minha vida. Minha cabeça é outra, tudo novo.</q><small>Aluna</small></div>
+      <div class="depo"><q>Eu, que me considero muito leiga nesse assunto, adorei.</q><small>Aluna</small></div>
+    </div>
+  </section>
+
+  <!-- MARCAS -->
+  <section id="marcas">
+    <div class="marcas">
+      <div class="rotulo">Para marcas</div>
+      <h2 class="serif">Tua marca no meu <em>perfil</em></h2>
+      <p>Audiência real e engajada, que confia no que eu indico. Já trabalhei com Dove, Shopee e L'Oréal Paris, entre outras.</p>
+      <div class="numeros">
+        <div class="num"><b>+200</b><span>marcas parceiras</span></div>
+        <div class="num"><b>89%</b><span>do público é feminino</span></div>
+      </div>
+      <div class="formatos">
+        <span>Reels e posts</span><span>Stories e recebidos</span><span>Lives de venda</span><span>Visitas</span><span>Conteúdo UGC</span>
+      </div>
+      <a class="btn cheio" href="https://wa.me/5547999323070?text=Oi%20Emillyn!%20Sou%20de%20uma%20marca%20e%20quero%20conversar%20sobre%20uma%20parceria" target="_blank" rel="noopener">Pedir mídia kit e orçamento</a>
+    </div>
+  </section>
+
+  <footer>
+    <div class="redes">
+      <a href="https://instagram.com/emillyn.amorim" target="_blank" rel="noopener" aria-label="Instagram"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r=".9" fill="currentColor" stroke="none"/></svg></a>
+      <a href="https://youtube.com/@emillynamorim" target="_blank" rel="noopener" aria-label="YouTube"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><rect x="2.5" y="5.5" width="19" height="13" rx="4"/><path d="M10 9.3v5.4l4.6-2.7z" fill="currentColor"/></svg></a>
+      <a href="https://wa.me/5547999323070?text=Oi%20Emillyn!%20Vim%20pelo%20link%20da%20bio" target="_blank" rel="noopener" aria-label="WhatsApp"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 19z"/><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5l1-1.3-1.8-1-1 .8a4 4 0 0 1-2-2l.8-1-1-1.8z"/></svg></a>
+    </div>
+    <p class="lema serif">O simples bem feito <em>dá certo.</em></p>
+    <small>© 2026 Emillyn Amorim</small>
+  </footer>
+
+</div>
+<script>
+  document.querySelectorAll('.opcao').forEach(function(b){
+    b.addEventListener('click', function(){
+      var alvo = document.getElementById(b.dataset.alvo);
+      if(!alvo) return;
+      alvo.scrollIntoView({behavior:'smooth', block:'center'});
+      var card = alvo.classList.contains('card') ? alvo : alvo.querySelector('.marcas');
+      document.querySelectorAll('.realce').forEach(function(c){c.classList.remove('realce')});
+      if(card && card.classList.contains('card')){ card.classList.add('realce'); setTimeout(function(){card.classList.remove('realce')}, 2600); }
+    });
+  });
+</script>
+</body>
+</html>
